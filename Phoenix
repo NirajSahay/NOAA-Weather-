@@ -1,0 +1,10 @@
+{
+  "KPHX": {
+    "city": "Phoenix",
+    "latitude": 33.4529,
+    "longitude": -112.0720,
+    "grid_i": 659,
+    "grid_j": 515,
+    "timezone": "America/Phoenix"
+  }
+}
